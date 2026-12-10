@@ -6,7 +6,7 @@ How to open
 
 What's inside
 - index.html ............ the Login screen (entry point)
-- *.dc.html ............. the 16 prototype screens (links between them work)
+- *.dc.html ............. the 17 prototype screens (links between them work)
 - support.js ............ the runtime that makes the screens interactive
 - assets/ ............... images (Ruby, logos)
 - fonts/ ................ Source Sans 3, bundled so no internet is needed
